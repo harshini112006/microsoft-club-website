@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  font-family: 'Poppins', sans-serif;
+  min-height:100vh;
+
+  background: linear-gradient(
+    135deg,
+    #fdf2f8,
+    #eff6ff,
+    #ecfdf5,
+    #fff7ed
+  );
+}
